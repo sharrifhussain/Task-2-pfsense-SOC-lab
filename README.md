@@ -16,7 +16,6 @@ This project was completed as part of my SOC Analyst Internship at ITSimplera So
 
 ## Tools Used
 - VMware Workstation
-- pfSense CE
 - pfBlockerNG
 - Windows 10
 - Kali Linux
